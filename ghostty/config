@@ -7,8 +7,10 @@ font-family = "Source Han Code JP"
 font-size = 13
 
 # --- ウィンドウ ---
-# タイトルバーを消す(Alacritty の decorations = "Buttonless" に相当)
-macos-titlebar-style = hidden
+# 透明なタイトルバーでボタンだけ隠す(Alacritty の decorations = "Buttonless" に相当)。
+# hidden にするとタイトルバーごと消え、マウスでウィンドウを動かせなくなる。
+macos-titlebar-style = transparent
+macos-window-buttons = hidden
 window-width = 235
 window-height = 60
 window-padding-x = 5
