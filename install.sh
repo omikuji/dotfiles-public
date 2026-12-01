@@ -28,9 +28,8 @@ fi
 link vim/.vimrc     "$HOME/.vimrc"
 link vim/.ideavimrc "$HOME/.ideavimrc"
 
-# Alacritty
-link alacritty/alacritty.toml "$HOME/.config/alacritty/alacritty.toml"
-link alacritty/theme.toml     "$HOME/.config/alacritty/theme.toml"
+# Ghostty
+link ghostty/config "$HOME/.config/ghostty/config"
 
 echo
 echo "完了。Neovim を開いて :PluginInstall を実行するとプラグインが入ります。"

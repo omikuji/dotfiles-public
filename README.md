@@ -1,6 +1,6 @@
 # dotfiles
 
-zsh・tmux・Neovim・Alacritty の設定ファイル。
+zsh・tmux・Neovim・Ghostty の設定ファイル。
 `vi` 風のキー操作と、黒地の Monokai 系の配色でそろえています。
 
 個人情報やマシン固有の設定は入れていません。
@@ -16,6 +16,15 @@ git clone https://github.com/omikuji/dotfiles-public.git ~/dotfiles-public
 `install.sh` はホームディレクトリに**シンボリックリンクを張ります**(既存のファイルは上書き)。
 そのあと Neovim を開いて `:PluginInstall` を実行してください。
 
+macOS で必要なアプリとフォント(Homebrew):
+
+```sh
+brew install --cask ghostty
+brew install tmux neovim
+```
+
+フォントは [源ノ角ゴシック Code JP](https://github.com/adobe-fonts/source-han-code-jp/releases) を入れてください。
+
 ## 中身
 
 | ファイル | 内容 |
@@ -26,7 +35,7 @@ git clone https://github.com/omikuji/dotfiles-public.git ~/dotfiles-public
 | `nvim/init.vim` | Vundle で NERDTree・ALE・vim-lsp・fugitive・gitgutter など。配色は molokai |
 | `vim/.vimrc` | Neovim が無い環境用の最小構成。ssh 先でもヤンクを手元のクリップボードへ送る(OSC 52) |
 | `vim/.ideavimrc` | JetBrains IDE の IdeaVim 用 |
-| `alacritty/` | Alacritty の設定と配色。起動フォントは「源ノ角ゴシック Code JP」 |
+| `ghostty/config` | Ghostty の設定と配色。フォントは「源ノ角ゴシック Code JP」。`TERM` は ssh 先でも崩れないよう `xterm-256color` |
 | `.inputrc` | bash などの readline 用 |
 
 ## マシン固有の設定

@@ -1,0 +1,57 @@
+# Ghostty の設定(alacritty/ の設定を移したもの)
+# 反映: Ghostty で Cmd+Shift+, (Reload Configuration)
+# 使える項目の一覧: ghostty +show-config --default --docs
+
+# --- フォント ---
+font-family = "Source Han Code JP"
+font-size = 13
+
+# --- ウィンドウ ---
+# タイトルバーを消す(Alacritty の decorations = "Buttonless" に相当)
+macos-titlebar-style = hidden
+window-width = 235
+window-height = 60
+window-padding-x = 5
+window-padding-y = 5
+# 閉じるときの確認を出さない(作業状態は tmux 側に残る)
+confirm-close-surface = false
+
+# --- キー ---
+# Option を Meta(Alt)として送る
+macos-option-as-alt = true
+# Cmd+Enter で最大化を切り替える
+keybind = cmd+enter=toggle_maximize
+
+# --- カーソル ---
+cursor-style = block
+cursor-style-blink = true
+# シェル統合はカーソル形状を変えるので、その機能だけ切る(常にブロック)
+shell-integration-features = no-cursor
+
+# --- 端末 ---
+# 既定の xterm-ghostty は ssh 先に terminfo が無いと表示が崩れる。
+# tmux.conf も xterm-256color 前提なので揃える。
+term = xterm-256color
+# vim / tmux の OSC 52 でクリップボードに書けるようにする(読み取りは確認を出す)
+clipboard-write = allow
+clipboard-read = ask
+
+# --- 配色(alacritty/theme.toml と同じ Monokai 系) ---
+background = #000000
+foreground = #ffffff
+palette = 0=#1a1a1a
+palette = 1=#f4005f
+palette = 2=#689918
+palette = 3=#fa8419
+palette = 4=#9d65ff
+palette = 5=#f4005f
+palette = 6=#58d1eb
+palette = 7=#c4c5b5
+palette = 8=#625e4c
+palette = 9=#f4005f
+palette = 10=#98e024
+palette = 11=#e0d561
+palette = 12=#9d65ff
+palette = 13=#f4005f
+palette = 14=#58d1eb
+palette = 15=#f6f6ef
